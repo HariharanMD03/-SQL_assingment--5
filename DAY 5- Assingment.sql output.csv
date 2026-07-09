@@ -1,0 +1,11 @@
+product_id,product_name,brand,price,stock_qty
+1,Smartphone,Samsung,27000.00,15
+2,Laptop,Dell,55000.00,8
+3,Headphones,Sony,2500.00,26
+4,Smartwatch,Apple,18000.00,12
+5,Television,LG,40000.00,6
+1,Smartphone,Samsung,27000.00,15
+2,Laptop,Dell,55000.00,8
+3,Headphones,Sony,2500.00,28
+4,Smartwatch,Apple,18000.00,12
+5,Television,LG,40000.00,6
